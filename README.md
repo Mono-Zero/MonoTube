@@ -59,9 +59,9 @@ Being honest about these:
 - **No comments, no live chat, no posting.** MonoTube is for watching.
 - **YouTube changes things.** When it does, MonoTube may break until it's updated.
 
-## Source
+Source and license
 
-MonoTube is closed source. This repo is its public face, not its code. All rights reserved.
+MonoTube's source repository is private, and this repo is its public face. The code the site serves is readable in your browser and is licensed under the MonoTube License, a short MIT-style license with two extra conditions: keep a visible "Powered by MonoTube" if you publish it, and no use for AI training. Full text: [LICENSE.txt](LICENSE.txt)
 
 The open-source libraries listed above, and everything they depend on, are used under their own licenses. Full notices: [mono-tube.vercel.app/THIRD_PARTY_NOTICES.txt](https://mono-tube.vercel.app/THIRD_PARTY_NOTICES.txt)
 
