@@ -59,7 +59,7 @@ Being honest about these:
 - **No comments, no live chat, no posting.** MonoTube is for watching.
 - **YouTube changes things.** When it does, MonoTube may break until it's updated.
 
-Source and license
+## Source and license
 
 MonoTube's source repository is private, and this repo is its public face. The code the site serves is readable in your browser and is licensed under the MonoTube License, a short MIT-style license with two extra conditions: keep a visible "Powered by MonoTube" if you publish it, and no use for AI training. Full text: [LICENSE.txt](LICENSE.txt)
 
