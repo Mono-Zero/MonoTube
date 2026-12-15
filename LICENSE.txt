@@ -1,0 +1,75 @@
+MonoTube License
+
+Copyright (c) 2026 MonoZero
+
+1. DEFINITIONS
+
+"Software" means the MonoTube software as made available to users,
+including all code, scripts, markup, styles, and assets delivered by
+the MonoTube website, bookmarklet, or any other MonoTube distribution,
+in readable, minified, or otherwise processed form, together with any
+modified version or derivative work of them. The Software does not
+include source repositories or build tooling that MonoZero has not
+published.
+
+"Publicly Published" means made available to anyone outside your own
+private use, including hosting it on a public website, distributing it
+as an app, extension, bookmarklet, or download, or publishing it in a
+repository anyone can access. Running a private copy for yourself or
+within your own household or organization does not count.
+
+"AI Purposes" means training, fine-tuning, distilling, or evaluating
+a machine learning or AI model, or including the Software in any
+dataset assembled for those uses.
+
+2. GRANT
+
+Permission is granted, free of charge, to any person obtaining a copy
+of the Software to use, copy, modify, merge, publish, distribute,
+sublicense, and sell copies of the Software, and to permit others to do
+so, subject to the conditions below.
+
+3. ATTRIBUTION
+
+If you Publicly Publish the Software, you must display the text
+"Powered by MonoTube" in a place where a user can see it without
+clicking, opening a menu, scrolling to an expandable section, or
+navigating to another page. The text must be readable against its
+background and not hidden, collapsed, or reduced to unreadable size.
+It may appear anywhere in the interface and does not need to link
+anywhere.
+
+4. NOTICES
+
+This license text and the copyright notice must be included in all
+copies or substantial portions of the Software.
+
+5. NO AI USE
+
+You may not use the Software, including its source code, for AI
+Purposes. This applies to every copy and every modified version.
+
+6. THIRD-PARTY CODE
+
+This license covers only the original code of the Software. Third-party
+components remain under their own licenses, listed in
+THIRD_PARTY_NOTICES.txt, and nothing here changes those terms.
+
+7. TERMINATION
+
+If you breach any condition of this license, your rights under it end
+automatically. If you stop the breach and correct it within 30 days of
+becoming aware of it, your rights are reinstated, unless you have
+breached this license before. Copies already lawfully received by
+others from you under this license are not affected, as long as they
+follow its terms.
+
+8. DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
